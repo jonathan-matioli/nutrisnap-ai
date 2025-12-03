@@ -1,0 +1,8 @@
+{
+  "name": "NutriSnap AI",
+  "description": "Transforme os ingredientes da sua geladeira em receitas deliciosas com Inteligência Artificial. Reconhecimento visual, dicas nutricionais e modo de preparo por voz.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
